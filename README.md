@@ -222,6 +222,9 @@ The STM32 then classifies the water level as:
 The ADC value, percentage, and water-level status are transmitted through **USART2** and displayed on the **Wokwi Serial Monitor**.
 
 ---
+## Output
+<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/b4f46fa8-7aac-42ae-a134-5df82812b64e" />
+
 
 ## Result
 
